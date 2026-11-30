@@ -160,7 +160,7 @@
     }
     if(r.p){
       var up = document.createElement('span'); up.className = 'up';
-      up.textContent = 'آخر تحديث ' + r.p;
+      up.innerHTML = 'آخر تحديث <span dir="ltr">' + r.p + '</span>';
       links.appendChild(up);
     }
 
