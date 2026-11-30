@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>نور ١٠٠٠ — ألف مشروع ذكاء اصطناعي مجاني</title>
+<meta name="description" content="فهرس عربي لـ ١٠٠٠ مشروع ذكاء اصطناعي مفتوح المصدر على GitHub، مع بحث وتصنيف وترتيب.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="glow"></div>
+
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="#top"><span class="dot"></span> نور <b>١٠٠٠</b></a>
+    <nav class="nav-links">
+      <a href="#projects">المشاريع</a>
+      <a href="#how">إزاي تستخدمه</a>
+      <a class="gh" href="https://github.com/faresbob954-ai/noor1000" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <canvas id="orb" aria-hidden="true"></canvas>
+    <div class="wrap hero-in">
+      <p class="kicker">مجاني بالكامل · بدون تسجيل · بدون تكلفة</p>
+      <h1>ألف مشروع<br><span class="grad">ذكاء اصطناعي</span> في مكان واحد</h1>
+      <p class="lead">فهرس عربي مرتب لـ ١٠٠٠ مشروع مفتوح المصدر على GitHub — أسماء، وصف، نجوم، رخصة، ورابط مباشر. ابحث وصفّي واختار.</p>
+      <div class="cta">
+        <a class="btn primary" href="#projects">تصفّح الألف مشروع</a>
+        <a class="btn ghost" href="#how">إزاي تستخدمه</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="stats wrap" id="stats">
+    <div class="stat"><b id="s1">١٠٠٠</b><span>مشروع</span></div>
+    <div class="stat"><b id="s2">—</b><span>نجمة على GitHub</span></div>
+    <div class="stat"><b id="s3">—</b><span>لغة برمجة</span></div>
+    <div class="stat"><b>٠</b><span>جنيه تكلفة</span></div>
+  </section>
+
+  <section class="wrap" id="projects">
+    <div class="toolbar">
+      <div class="search">
+        <input id="q" type="search" placeholder="ابحث بالاسم أو الوصف… مثلاً: agents, video, whisper" autocomplete="off">
+      </div>
+      <div class="selects">
+        <select id="lang" aria-label="اللغة"></select>
+        <select id="sort" aria-label="الترتيب">
+          <option value="stars">الأكثر نجومًا</option>
+          <option value="recent">الأحدث تحديثًا</option>
+          <option value="name">أبجديًا</option>
+        </select>
+      </div>
+    </div>
+    <div class="chips" id="chips"></div>
+    <p class="count" id="count"></p>
+    <div class="grid" id="grid"></div>
+    <div class="more-wrap"><button class="btn ghost" id="more">تحميل ٦٠ مشروع كمان</button></div>
+  </section>
+
+  <section class="wrap how" id="how">
+    <h2>إزاي تستخدم الموقع</h2>
+    <div class="how-grid">
+      <article><span>١</span><h3>ابحث</h3><p>اكتب كلمة في خانة البحث — بالإنجليزي أفضل لأن أسماء المشاريع إنجليزي. جرّب: <code>agent</code> أو <code>image</code> أو <code>speech</code>.</p></article>
+      <article><span>٢</span><h3>صفّي</h3><p>اضغط على أي تصنيف فوق (وكلاء، نماذج لغوية، صور…) أو اختار لغة برمجة من القائمة.</p></article>
+      <article><span>٣</span><h3>افتح على GitHub</h3><p>اضغط على أي كارت — هيفتح صفحة المشروع على GitHub فيها الشرح وطريقة التثبيت والملفات.</p></article>
+      <article><span>٤</span><h3>اقرأ الرخصة</h3><p>كل كارت بيوضح الرخصة. لو مكتوب «مخصصة» يعني المشروع له شروط خاصة — لازم تقراها قبل أي استخدام تجاري.</p></article>
+    </div>
+    <p class="note">الموقع ده فهرس وروابط — مش بيشغّل المشاريع جوه الصفحة. التشغيل بيحصل على جهازك أو على GitHub نفسه.</p>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <p>نور ١٠٠٠ — بيانات مجمّعة من GitHub API العلني. الأرقام بتتغير مع الوقت.</p>
+    <p class="dim">صُنع مجانًا بالكامل · بدون أي خدمة مدفوعة</p>
+  </div>
+</footer>
+
+<script src="data.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+<script>window.THREE||document.write('<script src="three.min.js"><\/script>');</script>
+<script src="app.js"></script>
+</body>
+</html>
